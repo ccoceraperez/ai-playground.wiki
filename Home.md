@@ -1,6 +1,2 @@
-
-## 📚 Repository Documentation
-[Repository Documentation](Repository-Documentation)
-
-## 🛠️ Technical Content
-[Technical Content](Technical-Content)
+## 📚 [Repository Documentation](https://github.com/ccoceraperez/ai-playground/wiki/Repository-Documentation)
+## 🛠️ [Technical Content](https://github.com/ccoceraperez/ai-playground/wiki/Technical-Content)
