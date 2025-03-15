@@ -1,6 +1,7 @@
-# Technical Content
 
 ## [architecture](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/architecture.md)
+- [🏛️Architecture](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/architecture.md#architecture)
+- [Diagrams](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/architecture.md#diagrams)
 ## [content](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/content.md)
 - [❤️Odin Parser](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/content.md#odin-parser)
 - [Description](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/content.md#description)
