@@ -11,3 +11,5 @@
 ## [Important-things](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/important-things.md)
 - [COntent1](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/important-things.md#content1)
 - [Content 2](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/important-things.md#content-2)
+## [Whatever](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/whatever.md)
+- [SOmething](https://github.com/ccoceraperez/ai-playground/blob/main/_docs/whatever.md#something)
